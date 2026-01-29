@@ -27,3 +27,4 @@ export default defineConfig([
     },
   },
 ])
+// Fix ESLint configuration to match project standards
