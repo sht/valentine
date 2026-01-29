@@ -7,4 +7,4 @@ export default defineConfig({
     react(),
     tailwindcss(), // <--- Add this
   ],
-})
+})// Update vite configuration for better build performance
