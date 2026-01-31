@@ -11,3 +11,4 @@ export default defineConfig({
 // Add support for environment variables
 // Refactor package dependencies
 // Add error handling in build process
+// Update README with setup instructions
