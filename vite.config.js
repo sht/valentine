@@ -12,3 +12,4 @@ export default defineConfig({
 // Refactor package dependencies
 // Add error handling in build process
 // Update README with setup instructions
+// Fix build cache issues
