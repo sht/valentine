@@ -29,3 +29,4 @@ export default defineConfig([
 ])
 // Fix ESLint configuration to match project standards
 // Refactor component structure
+// Add development documentation
